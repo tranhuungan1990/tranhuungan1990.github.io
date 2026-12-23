@@ -1,230 +1,126 @@
-<!DOCTYPE html>
-<html lang="en" class="no-js">
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Trần Hữu Ngạn</title>
-    <link rel="icon" type="image/png" href="dist/images/favicon.png" />
-    <link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:400,600" rel="stylesheet">
-    <link rel="stylesheet" href="dist/css/style.css">
-	<script src="https://unpkg.com/animejs@3.0.1/lib/anime.min.js"></script>
-    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
-</head>
-<body class="is-boxed has-animations">
-    <div class="body-wrap">
-        <header class="site-header">
-            <div class="container">
-                <div class="site-header-inner">
-                    <div class="brand header-brand">
-                        <h1 class="m-0">
-                            <a href="#">
-				<img class="header-logo-image" src="dist/images/logo-white.png" alt="Logo">
-                            </a>
-                        </h1>
-                    </div>
-                </div>
-            </div>
-        </header>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trần Hữu Ngạn | IT Manager</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light;--bg:#f5f7ff;--card:#fff;--ink:#141a33;--mut:#545c7d;--a:#4f46e5;--b:#0891b2;--line:#dde2f5}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1024;--card:#151b36;--ink:#eef1ff;--mut:#a7aecf;--a:#8b85ff;--b:#35d0ea;--line:#29325a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;gap:18px;align-items:center;height:62px}header b{margin-right:auto;font-size:18px}nav{display:flex;gap:18px;font-size:14px}nav a.on{color:var(--a);font-weight:600}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 14px;cursor:pointer}
+.btn{display:inline-block;padding:11px 22px;border-radius:10px;border:1px solid var(--a);font-weight:600}.btn.f{background:linear-gradient(120deg,var(--a),var(--b));border:0;color:#fff}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:60px;padding-bottom:70px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.15;margin:6px 0}h2{font-size:30px;margin-bottom:22px}h3{font-size:17px;margin-bottom:6px}
+.type{font-size:21px;color:var(--a);font-weight:600;min-height:34px}.type::after{content:"|";animation:k 1s steps(1) infinite}@keyframes k{50%{opacity:0}}
+p{color:var(--mut)}.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.pic{position:relative;justify-self:center;width:min(320px,100%)}
+.pic img{width:100%;aspect-ratio:1;display:block;object-fit:cover;border-radius:50%;border:5px solid var(--card);box-shadow:0 25px 60px -20px var(--a)}
+.term{position:absolute;left:-40px;bottom:-30px;background:#0b0f1f;color:#d8defc;font:12px/1.8 ui-monospace,Consolas,monospace;padding:12px 16px;border-radius:12px;animation:f 5s ease-in-out infinite}.term i{color:#4ade80;font-style:normal}
+@keyframes f{50%{transform:translateY(-10px)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;background:var(--card);border-block:1px solid var(--line);padding:22px 0}.stats strong{display:block;font-size:30px;color:var(--a)}
+section{padding-top:70px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card,.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card{transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-6px);border-color:var(--a)}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}.tabs button[aria-pressed=true]{background:var(--a);color:#fff}
+.tl{border-left:2px solid var(--line);padding-left:22px}.job{margin-bottom:14px;position:relative}.job::before{content:"";position:absolute;left:-30px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--b)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:160px 1fr auto;gap:12px;align-items:center}summary time,summary span{font-size:14px;color:var(--mut)}
+.job ul{margin:14px 0 0 18px;color:var(--mut)}.job[hidden]{display:none}
+.contact{margin:70px auto 40px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px}
+.js .rv{opacity:0;transform:translateY(24px);transition:.6s}.js .rv.in{opacity:1;transform:none}
+@media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr}.term{left:0}.stats{grid-template-columns:1fr 1fr;gap:16px}summary{grid-template-columns:1fr;gap:2px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{:root,:root[data-theme=dark]{--bg:#fff;--card:#fff;--ink:#000;--mut:#333;--a:#3730a3;--line:#ccc}header,.act,.tabs,.term{display:none}.hero{grid-template-columns:2fr 1fr;padding:0}.pic img{box-shadow:none}.rv{opacity:1!important;transform:none!important}section{padding-top:20px}.job,.card{break-inside:avoid;padding:12px}.job[hidden]{display:block}.contact{margin-top:20px}.type::after{display:none}}
 
-        <main>
-            <section class="hero">
-                <div class="container">
-                    <div class="hero-inner">
-			<div class="hero-copy">
-	                        <h1 class="hero-title mt-0">TRẦN HỮU NGẠN</h1>
-	                        <p class="hero-paragraph">
-                                - Địa chỉ: Phạm Văn Chiêu, Gò Vấp. HCM<br/>
-                                - Điện thoại: 0909 218 102<br/>
-                                - Email: tranhuungan@gmail.com<br/>
-                            </p>
-	                        <div class="hero-cta"><a class="button button-primary" href="https://zalo.me/0909218102">Liên hệ làm Web</a></div>
-						</div>
-						<div class="hero-figure anime-element">
-							<svg class="placeholder" width="528" height="396" viewBox="0 0 528 396">
-								<rect width="528" height="396" style="fill:transparent;" />
-							</svg>
-							<div class="hero-figure-box hero-figure-box-01" data-rotation="45deg"></div>
-							<div class="hero-figure-box hero-figure-box-02" data-rotation="-45deg"></div>
-							<div class="hero-figure-box hero-figure-box-03" data-rotation="0deg"></div>
-							<div class="hero-figure-box hero-figure-box-04" data-rotation="-135deg"></div>
-							<div class="hero-figure-box hero-figure-box-05"></div>
-							<div class="hero-figure-box hero-figure-box-06"></div>
-							<div class="hero-figure-box hero-figure-box-07"></div>
-							<div class="hero-figure-box hero-figure-box-08" data-rotation="-22deg"></div>
-							<div class="hero-figure-box hero-figure-box-09" data-rotation="-52deg"></div>
-							<div class="hero-figure-box hero-figure-box-10" data-rotation="-50deg"></div>
-						</div>
-                    </div>
-                </div>
-            </section>
+:root{--a:#0284c7;--b:#db2777}:root[data-theme=dark]{--a:#38bdf8;--b:#f472b6}
+body{font-family:Roboto,system-ui,sans-serif}
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.blob{position:absolute;width:384px;height:384px;border-radius:50%;filter:blur(64px);opacity:.3;animation:blob 7s infinite}
+@keyframes blob{33%{transform:translate(30px,-50px) scale(1.1)}66%{transform:translate(-20px,20px) scale(.9)}}
+.particle{position:absolute;border-radius:50%;background:linear-gradient(45deg,#0ea5e9,#ec4899);animation:float ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-20px)}}
+.btn.f,.tabs button[aria-pressed=true],h1{background:linear-gradient(-45deg,#0284c7,#db2777,#7c3aed,#0284c7);background-size:300% 300%;animation:gs 8s ease infinite}
+h1{-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes gs{50%{background-position:100% 50%}}
+.card{background:color-mix(in srgb,var(--card) 75%,transparent);backdrop-filter:blur(20px)}
+.card:hover{box-shadow:0 20px 40px rgba(0,0,0,.2)}
+#dot,#ring{position:fixed;left:0;top:0;border-radius:50%;pointer-events:none;z-index:99;opacity:0}
+#dot{width:8px;height:8px;margin:-4px;background:linear-gradient(45deg,#0ea5e9,#ec4899)}
+#ring{width:40px;height:40px;margin:-20px;border:2px solid rgba(14,165,233,.5);transition:scale .15s,opacity .3s}
+#up{position:fixed;right:20px;bottom:20px;z-index:8;width:44px;height:44px;border:0;border-radius:50%;color:#fff;background:linear-gradient(45deg,#0284c7,#db2777);opacity:0;visibility:hidden;transition:.3s}
+#up.on{opacity:1;visibility:visible}
+@media print{#bg,#dot,#ring,#up{display:none}h1{background:none;color:#000}}
 
-		
-            <section class="features section">
-                <div class="container">
-					<div class="features-inner section-inner has-bottom-divider">
-                        <div class="features-wrap">
-                            <div class="feature text-center is-revealing">
-                                <a href="https://www.thegioinhakhoaab.vn/">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/windows.webp" alt=""></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">THẾ GIỚI NHA KHOA AB</h4>
-                                        <p class="text-sm mb-0">www.thegioinhakhoaab.vn</p>
-                                    </div>
-                                </a>
-                            </div>
-							<div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/ZbwtM2Q">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/office.webp" alt="Feature 02"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">Office</h4>
-                                        <p class="text-sm mb-0">Bộ cài Office 2003 - 2019</p>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/cH4o4en">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/macos.webp" alt="Feature 03"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">MACOS</h4>
-                                        <p class="text-sm mb-0">Phần mềm và bộ cài MacOS</p>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/9lzyQJ">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/adobe.webp" alt="Feature 04"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">ADOBE</h4>
-                                        <p class="text-sm mb-0">Adobe CS6 - CC 2021</p>
-                                    </div>
-                                </a>
-                            </div>
-							<div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/6ILUSt">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/cad.webp" alt="Feature 05"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">AUTODESK</h4>
-                                        <p class="text-sm mb-0">AutoCAD, Matlap,...</p>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/bh5vcno">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/apps.webp" alt="Feature 06"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">APPS</h4>
-                                        <p class="text-sm mb-0">Phần mềm tổng hợp</p>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/BhXhx8ji">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/tool.webp" alt="Feature 06"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">TOOLS</h4>
-                                        <p class="text-sm mb-0">Kích hoạt bản quyền và tiện ích</p>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/DvOqrXkH">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/hackintosh.webp" alt="Feature 06"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">HACKINTOSH</h4>
-                                        <p class="text-sm mb-0">Bộ cài Hackintosh</p>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <a href="http://bblink.com/AleHGI">
-                                    <div class="feature-inner">
-                                        <div class="feature-icon">
-                                            <div class="imgBx"><img src="dist/images/app.webp" alt="Feature 06"></div>
-                                        </div>
-                                        <h4 class="feature-title mt-24">PITVN</h4>
-                                        <p class="text-sm mb-0">Tổng hợp</p>
-                                    </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+:root{--a:#1e40af;--b:#0f766e;--ink:#0b1220;--mut:#334155;--bg:#f1f5f9;--line:#cbd5e1}
+:root[data-theme=dark]{--a:#60a5fa;--b:#2dd4bf;--ink:#f1f5f9;--mut:#cbd5e1;--bg:#0a0f1c;--card:#121a2b;--line:#263449}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:18px;font-weight:500}
+h1,h2{font-weight:800}h3{font-size:20px}nav,button{font-size:16px}summary time,summary span{font-size:16px}summary b{font-size:19px}.type{font-size:25px}summary{grid-template-columns:180px 1fr auto}
+.btn.f,.tabs button[aria-pressed=true],#up,h1{background-image:linear-gradient(-45deg,#172554,#1d4ed8,#0f766e,#172554);background-size:300% 300%;color:#fff}
+h1{color:transparent}:root[data-theme=dark] h1{background-image:linear-gradient(-45deg,#93c5fd,#60a5fa,#2dd4bf,#93c5fd)}
+.blob{opacity:.22}.blob:nth-child(n){background:linear-gradient(90deg,#3b82f6,#14b8a6)!important}
+.particle,#dot{background:linear-gradient(45deg,#1d4ed8,#0d9488)}#ring{border-color:rgba(29,78,216,.55)}
+.pic img{box-shadow:0 25px 60px -20px #1e3a8a}
+.term{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 25px 50px -12px rgba(0,0,0,.25);color:#0b1220;font-size:14px}.term i{color:#15803d}
+:root[data-theme=dark] .term{background:rgba(0,0,0,.35);border-color:rgba(255,255,255,.1);color:#e2e8f0}:root[data-theme=dark] .term i{color:#4ade80}
+#th{display:grid;place-items:center;width:42px;height:42px;padding:0;border-radius:50%}#th .sun,:root[data-theme=dark] #th .moon{display:none}:root[data-theme=dark] #th .sun{display:block}
+.contact .btn{display:inline-flex;align-items:center;gap:10px}
+@media(max-width:760px){body{font-size:17px}.hero{grid-template-columns:1fr}summary{grid-template-columns:1fr}header b{font-size:17px}.contact{padding:22px}.contact .btn{font-size:16px}}
+@media print{body{font-size:13px}h1{background-image:none;color:#000}}
+.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;margin-bottom:14px;color:#fff;background:linear-gradient(135deg,#1d4ed8,#0f766e)}.ico svg{width:26px;height:26px}
+@media print{.ico{width:30px;height:30px;margin-bottom:6px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.ico svg{width:18px;height:18px}}.card{position:relative;overflow:hidden;isolation:isolate}
+.ico{position:absolute;right:-12px;bottom:-14px;z-index:-1;display:block;width:auto;height:auto;margin:0;background:none;color:var(--a);opacity:.06;pointer-events:none}.ico svg{display:block;width:112px;height:112px;stroke-width:1.5}
+:root[data-theme=dark] .ico{opacity:.08}
+@media print{.ico{width:auto;height:auto;margin:0}.ico svg{width:64px;height:64px}}
+:root{--bg:#f6f1e7;--card:#fcf9f3;--ink:#2e261f;--mut:#5e5246;--a:#854a24;--b:#a8603a;--line:#e3d7c3;--on:#fffaf2}
+:root[data-theme=dark]{--bg:#1c1713;--card:#27201a;--ink:#ede3d3;--mut:#c2b29c;--a:#d9a566;--b:#c98a63;--line:#3e3329;--on:#231a12}
+.btn.f,.tabs button[aria-pressed=true],#up,.hero h1,:root[data-theme=dark] .hero h1{background:var(--a);color:var(--on);animation:none}
+.hero h1,:root[data-theme=dark] .hero h1{background:none;color:var(--a)}
+.blob{opacity:.14;animation-duration:18s}.blob:nth-child(n){background:#d9a566!important}.blob:nth-child(2){background:#c4704a!important}
+.particle{background:var(--b);opacity:.25!important}.particle:nth-child(n+13){display:none}
+#dot{background:var(--a)}#ring{border-color:var(--b)}
+.pic img{box-shadow:0 20px 45px -25px #5c3a1e}
+.term{color:var(--ink)}.term i,:root[data-theme=dark] .term i{color:var(--b)}
+@media print{.hero h1,:root[data-theme=dark] .hero h1{color:#000}}
 
-			<section class="cta section">
-				<div class="container">
-					<div class="cta-inner section-inner">
-						<h3 class="section-title mt-0">Bạn cần thiết kế Website?</h3>
-						<div class="cta-cta">
-							<a class="button button-primary button-wide-mobile" href="https://zalo.me/0909218102">Zalo: 0909 218 102</a>
-						</div>
-					</div>
-				</div>
-			</section>
-        </main>
+:root{--ink:#140e09;--mut:#33291f;--a:#5a2b0c;--b:#8a4320;--on:#fff;--line:#d3c2a6}
+:root[data-theme=dark]{--ink:#fffaf0;--mut:#e6d9c5;--a:#f2c384;--b:#e3a47c;--on:#140e09;--line:#54463a}
+.btn{border-width:2px}.btn,button,nav a{font-weight:700}
 
-        <footer class="site-footer">
-            <div class="container">
-                <div class="site-footer-inner">
-                    <div class="brand footer-brand">
-						<a href="#">
-							<img class="header-logo-image" src="dist/images/logo-white.png" alt="Logo">
-						</a>
-                    </div>
-                    <ul class="footer-links list-reset">
-                        <li>
-                            <a>Make with ❤</a>
-                        </li>
-                    </ul>
-                    <ul class="footer-social-links list-reset">
-                        <li>
-                            <a href="https://fb.com/tranhuungan">
-                                <span class="screen-reader-text">Facebook</span>
-                                <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M6.023 16L6 9H3V6h3V4c0-2.7 1.672-4 4.08-4 1.153 0 2.144.086 2.433.124v2.821h-1.67c-1.31 0-1.563.623-1.563 1.536V6H13l-1 3H9.28v7H6.023z" fill="#0270D7"/>
-                                </svg>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#">
-                                <span class="screen-reader-text">Twitter</span>
-                                <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M16 3c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.6-2.1.8-.6-.6-1.5-1-2.4-1-1.7 0-3.2 1.5-3.2 3.3 0 .3 0 .5.1.7-2.7-.1-5.2-1.4-6.8-3.4-.3.5-.4 1-.4 1.7 0 1.1.6 2.1 1.5 2.7-.5 0-1-.2-1.5-.4C.7 7.7 1.8 9 3.3 9.3c-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.3 3.1 2.3-1.1.9-2.5 1.4-4.1 1.4H0c1.5.9 3.2 1.5 5 1.5 6 0 9.3-5 9.3-9.3v-.4C15 4.3 15.6 3.7 16 3z" fill="#0270D7"/>
-                                </svg>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#">
-                                <span class="screen-reader-text">Google</span>
-                                <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M7.9 7v2.4H12c-.2 1-1.2 3-4 3-2.4 0-4.3-2-4.3-4.4 0-2.4 2-4.4 4.3-4.4 1.4 0 2.3.6 2.8 1.1l1.9-1.8C11.5 1.7 9.9 1 8 1 4.1 1 1 4.1 1 8s3.1 7 7 7c4 0 6.7-2.8 6.7-6.8 0-.5 0-.8-.1-1.2H7.9z" fill="#0270D7"/>
-                                </svg>
-                            </a>
-                        </li>
-                    </ul>
-                    <div class="footer-copyright">&copy; 2021, all rights reserved</div>
-                </div>
-            </div>
-        </footer>
-    </div>
-
-    <script src="dist/js/main.min.js"></script>
-</body>
-</html>
+:root{--ink:#1c1d21;--mut:#34363c;--a:#25272d;--b:#4a4d55;--on:#fff}
+.term i{color:#8a4320}
+#edu .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){#edu .grid{grid-template-columns:1fr}}#projects .grid{grid-template-columns:repeat(2,minmax(0,1fr))}#projects .card{display:flex;flex-direction:column;gap:6px}.url{margin-top:auto;padding-top:8px;color:var(--a);font-size:16px;font-weight:700;overflow-wrap:anywhere}
+@media(max-width:600px){#projects .grid{grid-template-columns:1fr}}</style></head><body><div id="bg" aria-hidden="true"><div class="blob" style="top:0;left:20%;background:linear-gradient(90deg,#38bdf8,#ec4899);animation-delay:0s"></div><div class="blob" style="top:10%;right:15%;background:linear-gradient(90deg,#c084fc,#ec4899);animation-delay:2s"></div><div class="blob" style="bottom:-8%;left:45%;background:linear-gradient(90deg,#60a5fa,#06b6d4);animation-delay:4s"></div></div><div id="dot" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
+<header><div class="w"><b>Trần Hữu Ngạn</b><nav><a href="#about">Giới thiệu</a><a href="#skills">Năng lực</a><a href="#work">Kinh nghiệm</a><a href="#projects">Dự án</a><a href="#edu">Học vấn</a><a href="#contact">Liên hệ</a></nav><button id="th" aria-label="Đổi giao diện sáng hoặc tối" title="Sáng / tối"><svg class="moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg></button></div></header>
+<main><div class="w hero"><div><p>Xin chào, tôi là</p><h1>Trần Hữu Ngạn</h1><div class="type" id="ty">IT Manager</div>
+<p>Hơn 10 năm làm IT, đi lên từ kỹ thuật. Tôi từng lo từ mạng, máy chủ, camera ở chi nhánh đến viết phần mềm quản lý giỏ hàng và hợp đồng bất động sản.</p>
+<div class="act"><a class="btn f" href="#contact">Liên hệ tôi</a><a class="btn" href="javascript:print()">Lưu PDF / In CV</a></div></div>
+<div class="pic"><!-- ĐỔI AVATAR: thay giá trị src bên dưới, ví dụ src="avatar.jpg" --><img id="avatar" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0iI2VhZGZjYSIvPjxjaXJjbGUgY3g9IjIwMCIgY3k9IjE2MCIgcj0iNzUiIGZpbGw9IiNhODc0NGMiLz48cGF0aCBkPSJNNjAgNDAwYzAtOTAgNjAtMTQwIDE0MC0xNDBzMTQwIDUwIDE0MCAxNDB6IiBmaWxsPSIjYTg3NDRjIi8+PC9zdmc+" alt="Ảnh đại diện Trần Hữu Ngạn"><div class="term" aria-hidden="true">$ status --all<br><i>●</i> mạng &amp; camera<br><i>●</i> email, domain, hosting<br><i>●</i> backup database<br><i>●</i> phần mềm nội bộ</div></div></div>
+<div class="stats rv"><div><strong data-n="10">10+</strong>năm làm CNTT</div><div><strong>IT Ops</strong>hạ tầng &amp; hỗ trợ</div><div><strong>Web</strong>phần mềm nội bộ</div><div><strong>Multi-site</strong>văn phòng &amp; chi nhánh</div></div>
+<div class="w"><section id="about" class="rv"><h2>Cách tôi quản lý IT</h2><p style="max-width:70ch">Tôi muốn IT đi trước sự cố: hệ thống chạy ổn định, tài sản biết đang nằm đâu, lỗi xảy ra thì có quy trình xử lý. Phòng ban cần gì thì chọn công nghệ vừa với việc đó.</p></section>
+<section id="skills" class="rv"><h2>Năng lực</h2><div class="grid"><article class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></svg></span><h3>Hạ tầng mạng</h3><p>LAN/WAN, Wi-Fi, máy tính, máy in, camera, chấm công, tổng đài IP.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><h3>Hệ thống & dữ liệu</h3><p>Domain, hosting, email doanh nghiệp, máy chủ, backup database, lưu trữ.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="13" width="5" height="7" rx="2"/><rect x="17" y="13" width="5" height="7" rx="2"/></svg></span><h3>Vận hành & hỗ trợ</h3><p>Helpdesk, xử lý sự cố, quản lý thiết bị, bảo trì định kỳ cho văn phòng và chi nhánh.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><h3>Web & phần mềm</h3><p>PHP, MySQL, HTML5, CSS3, WordPress, Laravel; công cụ theo quy trình nghiệp vụ.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 2h6v4H9zM9 14l2 2 4-4"/></svg></span><h3>Triển khai dự án</h3><p>Khảo sát, lập kế hoạch, lắp mạng, camera, thiết bị cho địa điểm mới.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c3 0 1-3 2-4s7 1 7-5c0-5-4-9-9-9z"/><path d="M7.5 11h.01M11 7.5h.01M16 9h.01"/></svg></span><h3>Digital & thiết kế</h3><p>Banner, landing page, hình ảnh sự kiện; làm việc với Digital Marketing.</p></article></div></section>
+<section id="work"><h2>Kinh nghiệm</h2><div class="tabs"><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="web" aria-pressed="false">Có làm web &amp; phần mềm</button><button data-f="ops" aria-pressed="false">Hạ tầng &amp; kỹ thuật</button></div><div class="tl"><details class="job" data-k="web" open><summary><time>06/2024 – nay</time><b>Công ty TNHH TM Tùng Mỹ</b><span>Chuyên viên IT</span></summary><ul><li>Quản trị mạng, máy tính, máy in, camera, máy chấm công, tổng đài IP</li><li>Quản lý email, tên miền, hosting và website tumyshomes.com</li><li>Phát triển phần mềm quản lý giỏ hàng bất động sản và hợp đồng</li><li>Chuẩn bị thiết bị họp trực tuyến, máy chiếu; hỗ trợ người dùng</li></ul></details><details class="job" data-k="web"><summary><time>02/2023 – 06/2024</time><b>Công ty TNHH Thế Giới Nha Khoa AB</b><span>Chuyên viên IT</span></summary><ul><li>Làm website thegioinhakhoaab.vn và landing page quảng cáo</li><li>Quản trị mạng, máy tính, máy in, camera, máy chấm công</li><li>Giám sát thi công điện, mạng, camera khi mở chi nhánh</li><li>Quản lý phần mềm nha khoa VTTech, hỗ trợ họp trực tuyến</li></ul></details><details class="job" data-k="web"><summary><time>07/2021 – 06/2024</time><b>Công ty CP Hoa Mai Quán (HHG)</b><span>Chuyên viên IT</span></summary><ul><li>Quản trị mạng, máy tính và thiết bị tại công ty, chi nhánh</li><li>Thiết lập mạng nội bộ, xử lý sự cố mạng</li><li>Xây dựng, quản lý hoamaiquan.com, newbrich.com, honghac.com.vn</li><li>Lập kế hoạch bảo trì, nâng cấp định kỳ</li></ul></details><details class="job" data-k="ops"><summary><time>05/2021 – 06/2024</time><b>Công ty CP Đầu tư Tập đoàn Hồng Hạc (HHG)</b><span>Chuyên viên IT</span></summary><ul><li>Quản trị mạng, thiết bị và hỗ trợ kỹ thuật cho người dùng toàn Tập đoàn</li><li>Quản lý thiết bị CNTT; lên kế hoạch bảo trì, nâng cấp</li></ul></details><details class="job" data-k="web"><summary><time>01/2020 – 06/2024</time><b>Công ty CP New Brich Trading (HHG)</b><span>Chuyên viên IT</span></summary><ul><li>Thiết kế, quản trị website; thiết lập mạng nội bộ</li><li>Quản trị máy tính, máy chấm công, camera, máy in, photocopy</li><li>Xử lý sự cố mạng; lập kế hoạch bảo trì</li></ul></details><details class="job" data-k="web"><summary><time>02/2017 – 06/2019</time><b>Công ty CP Bình Điền – MeKong</b><span>Nhân viên IT</span></summary><ul><li>Quản trị mạng, máy in, chấm công, tổng đài, camera ở văn phòng và nhà máy</li><li>Lưu trữ tư liệu, backup database máy chủ; lập trình, quản trị website</li><li>Hướng dẫn người dùng phần mềm; bảo trì máy tính</li><li>Thiết kế banner (CorelDRAW, Photoshop), chụp và lưu tư liệu sự kiện</li></ul></details><details class="job" data-k="ops"><summary><time>11/2011 – 01/2017</time><b>Công ty TNHH Công nghệ tin học C.P</b><span>Nhân viên kỹ thuật</span></summary><ul><li>Lắp ráp, cài đặt, sửa máy tính và laptop</li><li>Bơm mực, sửa máy in; thi công, lắp đặt mạng</li></ul></details></div></section>
+<section id="projects" class="rv"><h2>Dự án đã làm</h2><div class="grid"><a class="card" href="https://minpos.xn--ngn-tgz.vn/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.500 11h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg></span><h3>MinPOS</h3><p>Phần mềm quản lý bán hàng và đơn hàng gọn nhẹ.</p><p class="url">minpos.ngạn.vn</p></a><a class="card" href="https://spin.xn--ngn-tgz.vn/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg></span><h3>Spin</h3><p>Ứng dụng vòng quay may mắn trực tuyến.</p><p class="url">spin.ngạn.vn</p></a><a class="card" href="https://thaoduocphuongthao.xn--ngn-tgz.vn/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 9 10 4 20 4c0 10-5 16-15 15zM5 19l9-9"/></svg></span><h3>Website Thảo Dược</h3><p>Website giới thiệu sản phẩm và bán thảo dược.</p><p class="url">thaoduocphuongthao.ngạn.vn</p></a><a class="card" href="https://eoffice.tumyshomes.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V4h10v17M15 9h4v12M8 8h4M8 12h4M8 16h4"/></svg></span><h3>Quản trị tổng thể cho Chủ đầu tư</h3><p>Phần mềm nội bộ cho chủ đầu tư bất động sản, quản lý giỏ hàng và hợp đồng.</p><p class="url">eoffice.tumyshomes.com</p></a></div></section>
+<section id="edu" class="rv"><h2>Học vấn &amp; đào tạo</h2><div class="grid"><div class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V17c3 3 9 3 12 0v-5.500M22 9v6"/></svg></span><h3>Đại học Sài Gòn</h3><p>Đại học, tốt nghiệp 04/2013</p></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M3 10l9-7 9 7z"/></svg></span><h3>Cao đẳng Kỹ thuật Lý Tự Trọng</h3><p>Cao đẳng, tốt nghiệp 08/2011</p></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M10 8l-3 3 3 2M14 8l3 3-3 2"/></svg></span><h3>Tin học Nhất Nghệ</h3><p>Lập trình web PHP &amp; MySQL, HTML5 &amp; CSS3 (05/2017)</p></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-5-5M8 13l2-3 2 2 2-3"/></svg></span><h3>Tin học Nhất Nghệ</h3><p>SEO, quảng bá thương hiệu doanh nghiệp (08/2017)</p></div></div></section>
+<section id="contact" class="contact rv"><h2>Trao đổi công việc</h2><p>Nếu anh/chị đang cần người phụ trách vận hành IT, hạ tầng hoặc phần mềm nội bộ, hãy gọi hoặc gửi email cho tôi. Tôi ở TP. Hồ Chí Minh.</p><div class="act"><a class="btn f" href="mailto:tranhuungan@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>tranhuungan@gmail.com</a><a class="btn" href="tel:0909218102"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3l2 5-2 2a14 14 0 0 0 8 8l2-2z"/></svg>0909 218 102</a></div></section></div></main><script>
+const $=s=>document.querySelectorAll(s),R=document.documentElement,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+R.dataset.theme=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+th.onclick=()=>R.dataset.theme=R.dataset.theme=='dark'?'light':'dark';
+const W=['IT Manager','IT Operations Manager','IT Supervisor / IT Lead'];let i=0,n=0,d=1;
+if(!still){(function t(){const w=W[i];n+=d;ty.textContent=w.slice(0,n);let ms=d>0?80:35;if(n==w.length){d=-1;ms=1600}else if(!n){d=1;i=(i+1)%W.length}setTimeout(t,ms)})()}
+R.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('[data-n]').forEach(c=>{if(still)return;let v=0,m=+c.dataset.n;const x=setInterval(()=>{c.textContent=++v+'+';if(v>=m)clearInterval(x)},90)})}),{threshold:.08});$('.rv').forEach(e=>io.observe(e));
+const sp=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&$('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))),{rootMargin:'-40% 0px -55%'});$('section[id]').forEach(s=>sp.observe(s));
+$('.tabs button').forEach(b=>b.onclick=()=>{$('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x==b));$('.job').forEach(j=>j.hidden=b.dataset.f!='all'&&j.dataset.k!=b.dataset.f)});
+let st;onbeforeprint=()=>{st=[...$('.job')].map(j=>j.open);$('.job').forEach(j=>j.open=true);ty.textContent=W[0]+' / IT Operations Manager'};onafterprint=()=>$('.job').forEach((j,k)=>j.open=st[k]);
+</script><button id="up" aria-label="Lên đầu trang">↑</button><script>{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,mouse=matchMedia('(pointer:fine)').matches;
+for(let i=0;i<30;i++){const p=document.createElement('div'),z=Math.random()*4+2;p.className='particle';p.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;top:${Math.random()*100}%;opacity:${Math.random()*.5+.2};animation-duration:${Math.random()*20+10}s;animation-delay:${Math.random()*5}s`;bg.append(p)}
+addEventListener('scroll',()=>up.classList.toggle('on',scrollY>300),{passive:true});up.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+if(mouse&&!calm){let x=0,y=0,a=0,b=0,c=0,e=0;
+addEventListener('mousemove',v=>{x=v.clientX;y=v.clientY;dot.style.opacity=ring.style.opacity=1});
+document.documentElement.addEventListener('mouseleave',()=>dot.style.opacity=ring.style.opacity=0);
+(function m(){a+=(x-a)*.15;b+=(y-b)*.15;c+=(x-c)*.08;e+=(y-e)*.08;dot.style.translate=a+'px '+b+'px';ring.style.translate=c+'px '+e+'px';requestAnimationFrame(m)})();
+document.querySelectorAll('a,button,summary').forEach(el=>{el.onmouseenter=()=>ring.style.scale=1.5;el.onmouseleave=()=>ring.style.scale=1});
+document.querySelectorAll('.card').forEach(k=>{k.onmousemove=v=>{const r=k.getBoundingClientRect();k.style.transform=`perspective(1000px) rotateX(${(v.clientY-r.top-r.height/2)/10}deg) rotateY(${(r.width/2-v.clientX+r.left)/10}deg) scale3d(1.05,1.05,1.05)`};k.onmouseleave=()=>k.style.transform=''})}
+}</script></body></html>
